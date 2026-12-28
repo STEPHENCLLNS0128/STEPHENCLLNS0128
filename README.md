@@ -1,12 +1,30 @@
-- 👋 Hi, I’m @STEPHENCLLNS0128
-- 👀 I’m interested in ... education-//azure ointegration>+software.
-- 🌱 I’m currently learning ...//coding+integrations//<humility.@loveyourself.🥉 
-- 💞️ I’m looking to collaborate on ...<learning experiences.@edu.😡 
-- 📫 How to reach me ...wallaby121737@gmail.com = 🥉 
-- 😄 Pronouns: ... he/ him/ 🏡 
-- ⚡ Fun fact: ... I can sing 🥉 
+# D. Collins 
 
-<!---
-STEPHENCLLNS0128/STEPHENCLLNS0128 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a lifelong learner whose interests span creative writing, any
+equine endeavor, software development, and emerging technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+
+![Creative Writing](https://img.shields.io/badge/Creative_Writing-8A2BE2?style=for-the-badge)
+![Equine Endeavors](https://img.shields.io/badge/Equine_Endeavors-228B22?style=for-the-badge)
+![Lifelong Learning](https://img.shields.io/badge/Lifelong_Learning-FF8C00?style=for-the-badge)
+
+- Python programming, automation, and data analysis
+- SQL database management and query optimization
+- Microsoft Azure administration and systems integration
+- GitHub, Azure DevOps, and AI-assisted development
+- Creative writing, storytelling, and artistic expression
+- Horsemanship, equine care, and related endeavors
+
+### 🤝 Open to Collaboration
+
+I warmly welcome opportunities to collaborate with kind,
+curious, and like-minded individuals who value creativity,
+innovation, mutual respect, and shared learning.
+
+*Different disciplines. Shared curiosity. Endless possibilities.*
